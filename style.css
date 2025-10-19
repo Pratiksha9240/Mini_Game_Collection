@@ -1,0 +1,114 @@
+/* 🌈 Fun, colorful, kid-friendly design */
+body {
+  font-family: 'Comic Sans MS', cursive;
+  text-align: center;
+  background: linear-gradient(135deg, #FFDEE9 0%, #B5FFFC 100%);
+  min-height: 100vh;
+  margin: 0;
+  padding: 20px;
+  color: #333;
+  overflow-x: hidden;
+}
+
+h1 {
+  font-size: 2.5rem;
+  color: #ff4081;
+  text-shadow: 2px 2px #fff;
+  margin-bottom: 20px;
+  animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+
+h2 {
+  color: #ff9800;
+  text-shadow: 1px 1px #fff;
+}
+
+.game-buttons {
+  margin: 20px 0;
+}
+
+button {
+  background: linear-gradient(45deg, #ff6f61, #ffcc33);
+  border: none;
+  color: white;
+  padding: 12px 25px;
+  margin: 8px;
+  border-radius: 25px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.3s;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+}
+
+.game {
+  margin-top: 25px;
+  padding: 20px;
+  background: #fff9c4;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  width: 80%;
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+  animation: fadeIn 0.8s ease;
+}
+
+.hidden {
+  display: none;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+#rps-result {
+  font-size: 1.2rem;
+  margin-top: 15px;
+  color: #444;
+  background: #f8bbd0;
+  border-radius: 15px;
+  padding: 10px;
+  display: inline-block;
+}
+
+#balloon-area {
+  position: relative;
+  width: 300px;
+  height: 300px;
+  margin: 20px auto;
+  border: 3px dashed #ff80ab;
+  background: linear-gradient(135deg, #e1bee7 0%, #b3e5fc 100%);
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.balloon {
+  position: absolute;
+  font-size: 32px;
+  cursor: pointer;
+  animation: float 1s linear;
+  user-select: none;
+}
+
+@keyframes float {
+  0% { transform: translateY(30px); opacity: 0.7; }
+  100% { transform: translateY(-30px); opacity: 1; }
+}
+
+#balloon-score {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #ff4081;
+  margin-top: 10px;
+}

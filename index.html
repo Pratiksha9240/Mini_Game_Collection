@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Game Collection</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🎮 Mini Game Collection 🎮</h1>
+
+  <div class="game-buttons">
+    <button onclick="showGame('rps')">Rock Paper Scissors</button>
+    <button onclick="showGame('balloon')">Click the Balloon</button>
+  </div>
+
+  <!-- Rock Paper Scissors -->
+  <div id="rps" class="game">
+    <h2>Rock Paper Scissors</h2>
+    <div class="choices">
+      <button onclick="playRPS('rock')">⚫Rock</button>
+      <button onclick="playRPS('paper')">📄 Paper</button>
+      <button onclick="playRPS('scissors')">✂️ Scissors</button>
+    </div>
+    <p id="rps-result"></p>
+  </div>
+
+  <!-- Balloon Game -->
+  <div id="balloon" class="game hidden">
+    <h2>🎈 Click the Balloon!</h2>
+    <p>Click as many balloons as you can in 10 seconds!</p>
+    <button onclick="startBalloonGame()">Start Game</button>
+    <div id="balloon-area"></div>
+    <p id="balloon-score"></p>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
